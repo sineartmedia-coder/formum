@@ -9,5 +9,5 @@
 //  ASLA buraya yazma — bu dosya GitHub'da herkese açık olacak.
 // =====================================================================
 
-export const SUPABASE_URL = "";   // ör. "https://abcdefgh.supabase.co"
-export const SUPABASE_KEY = "";   // ör. "sb_publishable_xxxxxxxxxxxx"
+export const SUPABASE_URL = "https://eypwszifydqsfseyjfyb.supabase.co";
+export const SUPABASE_KEY = "sb_publishable_lGSxlPOqpWrQqp93RUdBzA_lUrkcZTA";

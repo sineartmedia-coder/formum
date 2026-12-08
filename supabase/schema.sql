@@ -56,6 +56,12 @@ alter table public.responses enable row level security;
 
 revoke all on public.forms, public.contacts, public.responses from anon;
 
+-- Giriş yapan kullanıcıya (admin) tablo erişimi. Yeni Supabase projelerinde
+-- bu izinler otomatik verilmediği için açıkça veriyoruz; satırları yine RLS süzer.
+grant usage on schema public to anon, authenticated;
+grant select, insert, update, delete on public.forms, public.contacts to authenticated;
+grant select, update, delete on public.responses to authenticated;
+
 drop policy if exists forms_owner on public.forms;
 create policy forms_owner on public.forms
   for all to authenticated
